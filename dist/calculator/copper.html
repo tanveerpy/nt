@@ -1,0 +1,657 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculate Copper Weight & Volume | MaterialWeights - Construction Calculator</title>
+    <meta name="description" content="Instant Copper weight calculator. Formula: Weight = Volume x Density (8940 kg/m3). Ideal for construction and logistics planning.">
+    <link rel="canonical" href="/calculator/copper">
+
+    <!-- Open Graph / Social Media -->
+    <meta property="og:title" content="Calculate Copper Weight & Volume | MaterialWeights - Construction Calculator">
+    <meta property="og:description" content="Instant Copper weight calculator. Formula: Weight = Volume x Density (8940 kg/m3). Ideal for construction and logistics planning.">
+    <meta property="og:url" content="/calculator/copper">
+    <meta property="og:type" content="website">
+    
+    <!-- Favicon (SVG) -->
+    <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><path fill='%230d6efd' d='M2 2h12v12H2V2zm2 2v2h2V4H4zm4 0v2h2V4H8zm4 0v2h2V4h-2zm-8 4v2h2V8H4zm4 0v2h2V8H8zm4 0v2h2V8h-2zm-8 4v2h2v-2H4zm4 0v2h2v-2H8zm4 0v2h2v-2h-2z'/></svg>">
+
+    <!-- Bootstrap 5 CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+
+    <style>
+        body {
+            background-color: #f8f9fa;
+        }
+
+        /* Ad Styles */
+        .ad-container {
+            text-align: center;
+            margin: 20px 0;
+        }
+
+        .ad-label {
+            font-size: 0.75rem;
+            color: #adb5bd;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 5px;
+            display: block;
+        }
+
+        .ad-slot {
+            background: #eee;
+            border: 1px dashed #ccc;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #aaa;
+            margin: 0 auto;
+        }
+
+        .sidebar-ad {
+            min-height: 600px;
+            width: 100%;
+        }
+
+        .content-ad {
+            min-height: 280px;
+            width: 100%;
+            max-width: 100%;
+        }
+
+        .calculator-card {
+            background: #fff;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            border-top: 5px solid #0d6efd;
+            margin-bottom: 30px;
+        }
+
+        .material-list-item {
+            transition: transform 0.2s;
+        }
+
+        .material-list-item:hover {
+            transform: translateY(-3px);
+        }
+
+        /* Infographic Styles */
+        .infographic-box {
+            background: #f8f9fa;
+            border: 2px solid #0d6efd;
+            border-radius: 10px;
+            padding: 20px;
+            margin: 30px 0;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .infographic-title {
+            color: #0d6efd;
+            text-align: center;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 20px;
+            border-bottom: 2px solid #e9ecef;
+            padding-bottom: 10px;
+        }
+
+        .stat-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            text-align: center;
+        }
+
+        .stat-item {
+            background: white;
+            padding: 15px;
+            border-radius: 8px;
+            border: 1px solid #dee2e6;
+        }
+
+        .stat-value {
+            display: block;
+            font-size: 2rem;
+            font-weight: bold;
+            color: #198754;
+        }
+
+        .stat-label {
+            font-size: 0.9rem;
+            color: #6c757d;
+            text-transform: uppercase;
+        }
+
+        .step-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .step-list li {
+            position: relative;
+            padding-left: 50px;
+            margin-bottom: 20px;
+        }
+
+        .step-list li::before {
+            content: "\f00c";
+            /* Check icon */
+            font-family: "bootstrap-icons";
+            position: absolute;
+            left: 0;
+            top: 0;
+            width: 35px;
+            height: 35px;
+            background: #0d6efd;
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+        }
+
+        /* Infographic Styles */
+        .infographic-box {
+            background: #f8f9fa;
+            border: 2px solid #0d6efd;
+            border-radius: 10px;
+            padding: 20px;
+            margin: 30px 0;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .infographic-title {
+            color: #0d6efd;
+            text-align: center;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 20px;
+            border-bottom: 2px solid #e9ecef;
+            padding-bottom: 10px;
+        }
+
+        .stat-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            text-align: center;
+        }
+
+        .stat-item {
+            background: white;
+            padding: 15px;
+            border-radius: 8px;
+            border: 1px solid #dee2e6;
+        }
+
+        .stat-value {
+            display: block;
+            font-size: 2rem;
+            font-weight: bold;
+            color: #198754;
+        }
+
+        .stat-label {
+            font-size: 0.9rem;
+            color: #6c757d;
+            text-transform: uppercase;
+        }
+
+        .step-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .step-list li {
+            position: relative;
+            padding-left: 50px;
+            margin-bottom: 20px;
+        }
+
+        .step-list li::before {
+            content: "\f00c";
+            /* Check icon */
+            font-family: "bootstrap-icons";
+            position: absolute;
+            left: 0;
+            top: 0;
+            width: 35px;
+            height: 35px;
+            background: #0d6efd;
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+        }
+
+        /* Print Styles */
+        @media print {
+
+            .ad-container,
+            .related-materials,
+            footer,
+            nav,
+            #cookie-consent,
+            .btn-primary {
+                display: none !important;
+            }
+
+            .calculator-card {
+                border: 1px solid #ccc;
+                box-shadow: none;
+            }
+
+            body {
+                background: #fff;
+            }
+
+            a {
+                text-decoration: none;
+                color: #000;
+            }
+        }
+    </style>
+
+    <!-- JSON-LD Schema Markup -->
+            <script type="application/ld+json">
+                                        {
+                                          "@context": "https://schema.org",
+                                          "@type": "SoftwareApplication",
+                                          "name": "Copper Weight Calculator",
+                                          "applicationCategory": "BusinessApplication",
+                                          "operatingSystem": "Web",
+                                          "description": "Calculate the weight and volume of Copper.",
+                                          "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+                                        }
+                                        </script>
+        <script type="application/ld+json">
+                                        {
+                                          "@context": "https://schema.org",
+                                          "@type": "BreadcrumbList",
+                                          "itemListElement": [{
+                                            "@type": "ListItem", "position": 1, "name": "Home", "item": "/index.php"
+                                          },{
+                                            "@type": "ListItem", "position": 2, "name": "Copper", "item": "/calculator/copper"
+                                          }]
+                                        }
+                                        </script>
+    
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark mb-4">
+        <div class="container">
+            <a class="navbar-brand" href="">MaterialWeights - Construction Calculator</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/blog">Blog</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="row">
+
+            <!-- Main Content Area -->
+            <div class="col-lg-8">
+
+                
+                    <!-- Breadcrumbs -->
+                    <nav aria-label="breadcrumb" class="mb-3">
+                        <ol class="breadcrumb">
+                            <li class="breadcrumb-item"><a href="">Home</a></li>
+                            <li class="breadcrumb-item active" aria-current="page">Copper                            </li>
+                        </ol>
+                    </nav>
+
+                    <h1>Calculate Copper Weight & Volume</h1>
+                    <p class="lead">Reddish-brown metal, highly conductive and malleable.</p>
+
+                    
+                    <!-- Calculator Tool -->
+                    <div class="calculator-card">
+                        <div class="d-flex justify-content-between align-items-center mb-3">
+                            <h4 class="mb-0"><i class="bi bi-calculator"></i> Calculator</h4>
+                        </div>
+
+                        <!-- Validation Alert Placeholder -->
+                        <div id="validationAlert" class="alert alert-warning d-none" role="alert">
+                            Please check your inputs. All dimensions must be valid numbers.
+                        </div>
+
+                        <form id="calcForm">
+                            <input type="hidden" id="density" value="8940">
+
+                            <div class="row g-3 mb-3">
+                                <div class="col-md-4">
+                                    <label class="form-label">Length</label>
+                                    <input type="number" step="0.01" class="form-control" id="length" required
+                                        placeholder="0.00">
+                                </div>
+                                <div class="col-md-4">
+                                    <label class="form-label">Width</label>
+                                    <input type="number" step="0.01" class="form-control" id="width" required
+                                        placeholder="0.00">
+                                </div>
+                                <div class="col-md-4">
+                                    <label class="form-label">Depth/Height</label>
+                                    <input type="number" step="0.01" class="form-control" id="depth" required
+                                        placeholder="0.00">
+                                </div>
+                            </div>
+
+                            <div class="mb-3">
+                                <label class="form-label">Unit</label>
+                                <select class="form-select" id="unit">
+                                    <option value="meters">Meters (m)</option>
+                                    <option value="feet">Feet (ft)</option>
+                                    <option value="yards">Yards (yd)</option>
+                                    <option value="inches">Inches (in)</option>
+                                </select>
+                            </div>
+
+                            <div class="d-grid gap-2">
+                                <button type="button" class="btn btn-primary btn-lg"
+                                    onclick="calculate()">Calculate</button>
+                            </div>
+
+                            <div id="results" class="mt-4 p-3 bg-light rounded d-none border">
+                                <h5>Results:</h5>
+                                <p><strong>Volume:</strong> <span id="res-vol">0</span> m³</p>
+                                <p><strong>Estimated Weight:</strong> <span id="res-weight">0</span> kg (<span
+                                        id="res-lbs">0</span> lbs)</p>
+                            </div>
+                        </form>
+                    </div>
+
+                    <!-- Content Injection (SEO Optimized) -->
+                    <div class="content-article">
+
+                        <!-- Ad Slot 1 -->
+                        <div class="ad-container">
+                            <span class="ad-label">Advertisement</span>
+                            <div class="ad-slot content-ad">Ad Space</div>
+                        </div>
+
+                        <h2 class="mt-4">How to Calculate Copper Weight</h2>
+                        <p>Calculating the weight of <strong>Copper</strong> is
+                            straightforward if you know the volume and the density. The density of
+                            Copper is approximately
+                            <strong>8940 kg/m³</strong> (kilograms per cubic
+                            meter).
+                        </p>
+
+                        <h3>Step-by-Step Formula</h3>
+                        <p>To find the total mass, use the standard engineering formula:</p>
+                        <div class="alert alert-secondary text-center">
+                            <h4 class="mb-0">Weight = Volume &times; Density</h4>
+                            <small>(m = V &times; &rho;)</small>
+                        </div>
+
+                        <ol>
+                            <li><strong>Measure the Volume:</strong> First, determine the total volume of space you need to
+                                fill. This is calculated by multiplying length × width × depth. Make sure all measurements
+                                are in the same unit (e.g., meters).</li>
+                            <li><strong>Identify the Density:</strong> For Copper, the
+                                standard density is <strong>8940                                    kg/m³</strong>.</li>
+                            <li><strong>Multiply:</strong> Multiply your volume (in cubic meters) by the density to get the
+                                total weight in kilograms.</li>
+                        </ol>
+
+                        <div class="card bg-light mb-4">
+                            <div class="card-body">
+                                <h5 class="card-title">Quick Reference: Copper Weight
+                                    Chart</h5>
+                                <table class="table table-sm table-bordered">
+                                    <thead>
+                                        <tr>
+                                            <th>Volume</th>
+                                            <th>Weight (kg)</th>
+                                            <th>Weight (lbs)</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td>1 cubic meter (m<sup>3</sup>)</td>
+                                            <td>8940 kg</td>
+                                            <td>19,709.3                                                lbs</td>
+                                        </tr>
+                                        <tr>
+                                            <td>1 cubic yard (yd<sup>3</sup>)</td>
+                                            <td>6,835.1                                                kg</td>
+                                            <td>15,068.8                                                lbs</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                                <small class="text-muted"><em>*Values are approximate based on average density.</em></small>
+                            </div>
+                        </div>
+
+                        <h3>Why Copper Density Matters</h3>
+                        <p>Understanding the density of <strong>Copper</strong> is crucial
+                            for cost estimation, structural integrity, and logistics.
+                            With a density of 8940 kg/m³, you must ensure that
+                            your transport vehicles (trucks, trailers, or wheelbarrows) and support structures can safely
+                            handle the load.
+                            Overloading can lead to safety hazards, mechanical failures of equipment, or structural
+                            collapse.</p>
+
+                        <h3>Copper Usage Tips</h3>
+                        <p>Used for plumbing pipes and electrical wiring.</p>
+
+                        <h3>Frequently Asked Questions about Copper</h3>
+                        <div class="accordion mb-5" id="faqAccordion">
+                                                            <div class="accordion-item">
+                                    <h2 class="accordion-header" id="heading0">
+                                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                            data-bs-target="#collapse0">
+                                            How heavy is Copper compared to Steel?                                        </button>
+                                    </h2>
+                                    <div id="collapse0" class="accordion-collapse collapse"
+                                        data-bs-parent="#faqAccordion">
+                                        <div class="accordion-body">
+                                            Copper is denser than steel (8940 kg/m³ vs 7850 kg/m³), which adds to the cost of large copper components.                                        </div>
+                                    </div>
+                                </div>
+                                                            <div class="accordion-item">
+                                    <h2 class="accordion-header" id="heading1">
+                                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                            data-bs-target="#collapse1">
+                                            Does Copper corrode or rust?                                        </button>
+                                    </h2>
+                                    <div id="collapse1" class="accordion-collapse collapse"
+                                        data-bs-parent="#faqAccordion">
+                                        <div class="accordion-body">
+                                            Copper does not rust like iron. Instead, it forms a green protective layer called 'patina' or 'verdigris' over time.                                        </div>
+                                    </div>
+                                </div>
+                                                            <div class="accordion-item">
+                                    <h2 class="accordion-header" id="heading2">
+                                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                            data-bs-target="#collapse2">
+                                            Why is Copper used for water pipes?                                        </button>
+                                    </h2>
+                                    <div id="collapse2" class="accordion-collapse collapse"
+                                        data-bs-parent="#faqAccordion">
+                                        <div class="accordion-body">
+                                            Copper is biostatic (stops bacteria growth), non-toxic, resists corrosion, and is easy to join with solder.                                        </div>
+                                    </div>
+                                </div>
+                                                    </div>
+
+                        <!-- Related Materials -->
+                        <div class="related-materials mt-5 pt-4 border-top">
+                            <h4>Other Materials You Might Need</h4>
+                            <div class="row">
+                                                                    <div class="col-md-4 mb-3">
+                                        <div class="card h-100">
+                                            <div class="card-body p-3">
+                                                <h6 class="card-title mb-1"><a href="/calculator/lead"
+                                                        class="text-decoration-none stretched-link">Lead</a>
+                                                </h6>
+                                                <small class="text-muted">11340 kg/m³</small>
+                                            </div>
+                                        </div>
+                                    </div>
+                                                                    <div class="col-md-4 mb-3">
+                                        <div class="card h-100">
+                                            <div class="card-body p-3">
+                                                <h6 class="card-title mb-1"><a href="/calculator/crushed-stone"
+                                                        class="text-decoration-none stretched-link">Crushed Stone</a>
+                                                </h6>
+                                                <small class="text-muted">1600 kg/m³</small>
+                                            </div>
+                                        </div>
+                                    </div>
+                                                                    <div class="col-md-4 mb-3">
+                                        <div class="card h-100">
+                                            <div class="card-body p-3">
+                                                <h6 class="card-title mb-1"><a href="/calculator/sandstone"
+                                                        class="text-decoration-none stretched-link">Sandstone</a>
+                                                </h6>
+                                                <small class="text-muted">2300 kg/m³</small>
+                                            </div>
+                                        </div>
+                                    </div>
+                                                            </div>
+                        </div>
+                    </div>
+
+                
+            </div>
+
+            <!-- Sidebar -->
+            <div class="col-lg-4">
+                <div class="p-4 bg-light rounded">
+                    <h4>About Us</h4>
+                    <p class="small text-muted mb-0">Free construction material weight and volume calculator. Get density data for concrete, sand, steel, wood, and more.</p>
+                </div>
+
+                <!-- Ad Slot 2 -->
+                <div class="ad-container">
+                    <span class="ad-label">Advertisement</span>
+                    <div class="ad-slot sidebar-ad mt-4">Sidebar Ad</div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Cookie Consent Banner -->
+    <div id="cookie-consent" class="fixed-bottom p-4 bg-dark text-white text-center" style="display: none;">
+        <div class="container">
+            <p class="mb-2">We use cookies to personalize content and ads, to provide social media features and to
+                analyze our traffic. By clicking "Accept", you agree to our use of cookies.</p>
+            <button class="btn btn-primary btn-sm me-2" onclick="acceptCookies()">Accept</button>
+            <a href="/privacy" class="btn btn-outline-light btn-sm">Privacy Policy</a>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-white text-center py-4 mt-5">
+        <div class="container">
+            <p class="mb-2">&copy; 2026 MaterialWeights - Construction Calculator. All rights reserved.</p>
+            <p class="small text-white-50 mb-3" style="font-size: 0.8em;">
+                <strong>Disclaimer:</strong> The calculations provided by this tool are for estimation purposes only.
+                Material densities can vary significantly based on moisture content, source, and compaction.
+                Always verify measurements with a professional surveyor or supplier before ordering materials.
+                We accept no liability for errors or financial loss resulting from the use of this tool.
+            </p>
+            <small>
+                <a href="/privacy" class="text-white-50 text-decoration-none mx-2">Privacy</a>
+                <a href="/terms" class="text-white-50 text-decoration-none mx-2">Terms</a>
+                <a href="/sitemap" class="text-white-50 text-decoration-none mx-2">Sitemap</a>
+            </small>
+        </div>
+    </footer>
+
+    <!-- Bootstrap Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+        // Cookie Consent Logic
+        function checkCookies() {
+            if (!localStorage.getItem('cookieConsent')) {
+                document.getElementById('cookie-consent').style.display = 'block';
+            }
+        }
+
+        function acceptCookies() {
+            localStorage.setItem('cookieConsent', 'true');
+            document.getElementById('cookie-consent').style.display = 'none';
+        }
+
+        document.addEventListener("DOMContentLoaded", checkCookies);
+
+        function calculate() {
+            // Reset Validation
+            const alertBox = document.getElementById('validationAlert');
+            alertBox.classList.add('d-none');
+
+            const inputs = ['length', 'width', 'depth'];
+            let isValid = true;
+
+            // Check for empty or invalid inputs
+            inputs.forEach(id => {
+                const el = document.getElementById(id);
+                if (!el.value || parseFloat(el.value) <= 0) {
+                    isValid = false;
+                    el.classList.add('is-invalid');
+                } else {
+                    el.classList.remove('is-invalid');
+                }
+            });
+
+            if (!isValid) {
+                alertBox.classList.remove('d-none');
+                return;
+            }
+
+            const length = parseFloat(document.getElementById('length').value);
+            const width = parseFloat(document.getElementById('width').value);
+            const depth = parseFloat(document.getElementById('depth').value);
+            const density = parseFloat(document.getElementById('density').value);
+            const unit = document.getElementById('unit').value;
+
+            let volumeM3 = 0;
+            let l_m = length;
+            let w_m = width;
+            let d_m = depth;
+
+            if (unit === 'feet') { l_m *= 0.3048; w_m *= 0.3048; d_m *= 0.3048; }
+            else if (unit === 'yards') { l_m *= 0.9144; w_m *= 0.9144; d_m *= 0.9144; }
+            else if (unit === 'inches') { l_m *= 0.0254; w_m *= 0.0254; d_m *= 0.0254; }
+
+            volumeM3 = l_m * w_m * d_m;
+            const weightKg = volumeM3 * density;
+            const weightLbs = weightKg * 2.20462;
+
+            document.getElementById('res-vol').innerText = volumeM3.toFixed(3);
+            document.getElementById('res-weight').innerText = weightKg.toFixed(1);
+            document.getElementById('res-lbs').innerText = weightLbs.toFixed(1);
+
+            document.getElementById('results').classList.remove('d-none');
+        }
+    </script>
+</body>
+
+</html>

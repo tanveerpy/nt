@@ -1,0 +1,1102 @@
+[
+  {
+    "id": 1,
+    "name": "Ordinary Concrete",
+    "slug": "ordinary-concrete",
+    "density_kg_m3": 2400,
+    "description": "Standard concrete mix used for general construction purposes. Contains cement, sand, and aggregate.",
+    "usage_guide": "Use for foundations, slabs, and structural components. Ensure proper curing for maximum strength. Typically mixed in a 1:2:3 ratio of cement, sand, and aggregate.",
+    "faqs": [
+      {
+        "q": "What is the standard weight of Ordinary Concrete?",
+        "a": "Ordinary concrete weighs approximately 2400 kg per cubic meter 150 lbs/ft³. This weight can vary slightly depending on the aggregate used."
+      },
+      {
+        "q": "How long does Ordinary Concrete take to set and cure?",
+        "a": "Concrete typically sets within 24 to 48 hours but takes about 28 days to reach its full structural strength (curing process)."
+      },
+      {
+        "q": "Can I pour Ordinary Concrete during rain?",
+        "a": "It is not recommended. Heavy rain can dilute the mix, weakening the final structure. Light mist is generally acceptable if covered quickly."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Reinforced Concrete",
+    "slug": "reinforced-concrete",
+    "density_kg_m3": 2500,
+    "description": "Concrete embedded with steel reinforcing bars (rebar) or mesh to increase tensile strength.",
+    "usage_guide": "Essential for beams, columns, and heavy-load floors. The steel reinforcement prevents cracking under tension.",
+    "faqs": [
+      {
+        "q": "How much heavier is Reinforced Concrete compared to plain concrete?",
+        "a": "Reinforced concrete is slightly heavier, averaging around 2500 kg/m³, due to the added weight of the steel reinforcement bars."
+      },
+      {
+        "q": "Why is steel rebar added to concrete?",
+        "a": "Concrete is very strong in compression but weak in tension. Steel rebar provides the necessary tensile strength to prevent cracking."
+      },
+      {
+        "q": "Will the rebar rust inside the concrete?",
+        "a": "If the concrete is poured correctly with adequate 'cover' depth, the alkaline nature of concrete protects the steel from rusting."
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Dry Sand",
+    "slug": "dry-sand",
+    "density_kg_m3": 1600,
+    "description": "Loose, dry sand free from moisture. Used in mortars, concrete mixes, and landscaping.",
+    "usage_guide": "Ideal for mixing mortar or as a base for pavers. Ensure it is kept dry if being stored for future mixing.",
+    "faqs": [
+      {
+        "q": "What is the weight of Dry Sand per cubic meter?",
+        "a": "Loose, dry sand weighs approximately 1600 kg per cubic meter. This creates a solid base for various construction projects."
+      },
+      {
+        "q": "Is Dry Sand suitable for children's play pits?",
+        "a": "Standard construction sand is often too coarse and may stain clothes. It is better to purchase specific 'play sand' which is washed and finer."
+      },
+      {
+        "q": "Can beach sand be used for making concrete?",
+        "a": "No, beach sand contains salt which absorbs moisture and can corrode steel reinforcement, weakening the concrete structure."
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Wet Sand",
+    "slug": "wet-sand",
+    "density_kg_m3": 1920,
+    "description": "Sand that has absorbed water. significantly heavier than dry sand due to moisture content.",
+    "usage_guide": "Commonly found in outdoor piles. Be aware of the extra weight when transporting.",
+    "faqs": [
+      {
+        "q": "Why does Wet Sand weigh so much more than dry sand?",
+        "a": "Water fills the microscopic voids between the sand particles, adding significant mass without increasing the volume."
+      },
+      {
+        "q": "Can I use Wet Sand for mixing mortar?",
+        "a": "Yes, you can use wet sand, but you must reduce the amount of water you add to the mix to compensate for the moisture already present."
+      },
+      {
+        "q": "What is the best way to dry out Wet Sand?",
+        "a": "Spread the sand in a thin layer under direct sunlight. Frequent raking will expose damp layers to the air and speed up drying."
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Gravel (Loose)",
+    "slug": "gravel-loose",
+    "density_kg_m3": 1520,
+    "description": "Loose aggregation of rock fragments. Used for drainage, driveways, and concrete mixes.",
+    "usage_guide": "Excellent for drainage layers behind retaining walls or as a sub-base for driveways.",
+    "faqs": [
+      {
+        "q": "What is the typical stone size for this gravel density?",
+        "a": "This density calculation applies to standard loose gravel with stones typically ranging from 10mm to 20mm in diameter."
+      },
+      {
+        "q": "Does Loose Gravel compact well for driveways?",
+        "a": "Loose gravel tends to shift under tires. For a solid, non-moving driveway base, 'crushed stone' or 'road base' is a better choice."
+      },
+      {
+        "q": "Is Gravel effective for drainage purposes?",
+        "a": "Yes, gravel is excellent for drainage as the gaps between stones allow water to flow through freely, preventing pooling."
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Cement (Portland)",
+    "slug": "cement-portland",
+    "density_kg_m3": 1440,
+    "description": "A binding agent used in concrete and mortar. A fine powder that hardens when mixed with water.",
+    "usage_guide": "Must be kept absolutely dry effectively. Used as the binder in concrete, mortar, and stucco.",
+    "faqs": [
+      {
+        "q": "How many bags of cement fit in a cubic meter?",
+        "a": "Loose cement has a density of about 1440 kg/m³. Since a standard bag is often 25kg or 50kg, you can calculate the exact bag count based on weight."
+      },
+      {
+        "q": "Does Cement have an expiration date?",
+        "a": "Yes, cement can expire. If exposed to moisture or high humidity, it creates lumps and loses its binding effectiveness."
+      },
+      {
+        "q": "Is wet cement dangerous to touch?",
+        "a": "Yes, wet cement is highly alkaline (caustic) and can cause severe chemical burns. Always wear waterproof gloves when handling it."
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Common Brick",
+    "slug": "common-brick",
+    "density_kg_m3": 1920,
+    "description": "Standard clay bricks used for walls and structural masonry.",
+    "usage_guide": "Used for load-bearing walls and facades. Requires mortar for bonding.",
+    "faqs": [
+      {
+        "q": "How heavy is a standard pallet of Common Bricks?",
+        "a": "Weight depends on the brick count (usually 400-500), but with a density of 1920 kg/m³, a full pallet is extremely heavy and requires mechanical lifting."
+      },
+      {
+        "q": "Are Common Bricks frost resistant?",
+        "a": "Most common bricks have moderate frost resistance, but for areas with severe freeze-thaw cycles, 'Engineering Bricks' are recommended."
+      },
+      {
+        "q": "Can I paint over Common Brick walls?",
+        "a": "Yes, but you must use a breathable masonry paint. Sealing the brick with non-breathable paint can trap moisture and cause spalling."
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Engineering Brick",
+    "slug": "engineering-brick",
+    "density_kg_m3": 2300,
+    "description": "Dense, strong bricks with low water absorption. Used for damp proof courses and heavy loads.",
+    "usage_guide": "Ideal for groundworks, retaining walls, and areas liable to damp.",
+    "faqs": [
+      {
+        "q": "What is the difference between Engineering Brick and Common Brick?",
+        "a": "Engineering bricks are fired at higher temperatures, making them much denser (2300 kg/m³), stronger, and more water-resistant."
+      },
+      {
+        "q": "Are Engineering Bricks used for their appearance?",
+        "a": "Generally no. They are chosen for their structural properties and durability, though some people like their smooth, industrial look."
+      },
+      {
+        "q": "Why are Engineering Bricks more expensive?",
+        "a": "They require more energy to manufacture and must meet stricter strength and absorption standards, increasing their cost."
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Steel (Mild)",
+    "slug": "steel-mild",
+    "density_kg_m3": 7850,
+    "description": "Common construction steel used for beams, gliders, and general fabrication.",
+    "usage_guide": "Used for structural frameworks (RSJs). Must be painted or galvanized to prevent rust.",
+    "faqs": [
+      {
+        "q": "How heavy is Mild Steel compared to other metals?",
+        "a": "Mild steel is very dense at 7850 kg/m³. A small section can be deceptively heavy, so always check weights before lifting."
+      },
+      {
+        "q": "Will Mild Steel rust if left outdoors?",
+        "a": "Yes, mild steel creates iron oxide (rust) quickly when exposed to moisture. It must be painted, galvanized, or oiled for protection."
+      },
+      {
+        "q": "Is Mild Steel easy to weld?",
+        "a": "Yes, mild steel is one of the easiest metals to weld, making it the standard choice for construction fabrication."
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Stainless Steel (304)",
+    "slug": "stainless-steel-304",
+    "density_kg_m3": 7930,
+    "description": "Corrosion-resistant steel alloy. Used for architectural features, kitchens, and externals.",
+    "usage_guide": "Use where rust prevention is critical or for aesthetic finishes.",
+    "faqs": [
+      {
+        "q": "Will Stainless Steel rust over time?",
+        "a": "Grade 304 Stainless Steel is highly resistant to rust, but it can stain ('tea staining') in harsh coastal or chlorinated environments."
+      },
+      {
+        "q": "Is Stainless Steel magnetic?",
+        "a": "Most austenitic stainless steels, like 304, are non-magnetic or only very slightly magnetic due to their crystalline structure."
+      },
+      {
+        "q": "Is Stainless Steel stronger than Mild Steel?",
+        "a": "They have similar yield strengths, but stainless steel is tougher and harder to drill or cut due to 'work hardening'."
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "name": "Aluminum",
+    "slug": "aluminum",
+    "density_kg_m3": 2700,
+    "description": "Lightweight, corrosion-resistant metal. Used for window frames, roofing, and cladding.",
+    "usage_guide": "Great where weight is a concern. Does not need painting.",
+    "faqs": [
+      {
+        "q": "How much lighter is Aluminum compared to Steel?",
+        "a": "Aluminum is approximately one-third the weight of steel (2700 kg/m³ vs 7850 kg/m³), making it ideal for lightweight structures."
+      },
+      {
+        "q": "Does Aluminum need to be painted to prevent corrosion?",
+        "a": "No, aluminum naturally forms a protective oxide layer that prevents rust. However, it can be powder-coated for color."
+      },
+      {
+        "q": "Is Aluminum strong enough for structural use?",
+        "a": "While not as strong as steel by volume, its high strength-to-weight ratio makes it suitable for many structural applications like window frames."
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "name": "Granite",
+    "slug": "granite",
+    "density_kg_m3": 2750,
+    "description": "Hard, igneous rock. Used for countertops, cladding, and paving.",
+    "usage_guide": "Extremely durable and scratch-resistant. Requires diamond tools to cut.",
+    "faqs": [
+      {
+        "q": "Is Granite heavier than concrete?",
+        "a": "Yes, Granite is denser and harder than concrete, weighing approximately 2750 kg/m³. It is crucial to have strong supports for granite countertops."
+      },
+      {
+        "q": "Does Granite stain easily?",
+        "a": "Granite is relatively porous. While it resists stains better than marble, it should be sealed regularly to prevent oil or wine stains."
+      },
+      {
+        "q": "Can hot pans damage Granite surfaces?",
+        "a": "Granite is very heat resistant and generally won't be damaged by hot pans, though trivets are still recommended to protect the sealant."
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "name": "Marble",
+    "slug": "marble",
+    "density_kg_m3": 2600,
+    "description": "Metamorphic rock known for its veined appearance. Used for flooring and sculpture.",
+    "usage_guide": "Softer than granite. Adds elegance but requires care as it stains and scratches easily.",
+    "faqs": [
+      {
+        "q": "Is Marble a good choice for kitchen countertops?",
+        "a": "Marble is beautiful but maintenance-heavy. It is prone to etching from acidic foods (like lemon) and staining from spills."
+      },
+      {
+        "q": "What is the best way to clean Marble?",
+        "a": "Never use harsh chemicals or vinegar. Use warm water or a pH-neutral cleaner specifically designed for natural stone."
+      },
+      {
+        "q": "How heavy is Marble?",
+        "a": "Marble is a heavy stone, weighing around 2600 kg/m³. Ensure your floor joists or cabinets can support the load."
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "name": "Pine Wood (Softwood)",
+    "slug": "pine-wood",
+    "density_kg_m3": 500,
+    "description": "Common softwood used for framing, furniture, and general carpentry.",
+    "usage_guide": "Easy to cut and screw. Must be treated if used outdoors.",
+    "faqs": [
+      {
+        "q": "Is Pine wood strong enough for construction?",
+        "a": "Yes, structural pine is the standard for wall framing. It keeps the building light while providing adequate compressive strength."
+      },
+      {
+        "q": "Will untreated Pine rot outdoors?",
+        "a": "Yes, untreated pine will rot quickly if exposed to moisture. For outdoor projects, use Pressure Treated (PT) pine."
+      },
+      {
+        "q": "Is Pine lightweight?",
+        "a": "Yes, with a density of 500 kg/m³, it is much lighter than hardwoods like Oak, making it easier to handle."
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "name": "Oak Wood (Hardwood)",
+    "slug": "oak-wood",
+    "density_kg_m3": 750,
+    "description": "Dense, durable hardwood used for flooring, furniture, and structural beams.",
+    "usage_guide": "Harder to work than pine but very long-lasting. Requires pre-drilling for screws.",
+    "faqs": [
+      {
+        "q": "Why is Oak wood more expensive than Pine?",
+        "a": "Oak grows much slower than pine, making it scarcer. It is also more durable and harder, which adds to its value."
+      },
+      {
+        "q": "Can Oak be used for outdoor furniture?",
+        "a": "Yes, Oak (especially White Oak) has natural water resistance and resists rot, making it excellent for outdoor use."
+      },
+      {
+        "q": "Is Oak difficult to work with?",
+        "a": "Oak is dense (750 kg/m³) and hard. You will typically need to pre-drill holes for screws to prevent the wood from splitting."
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "name": "Glass (Plate)",
+    "slug": "glass-plate",
+    "density_kg_m3": 2500,
+    "description": "Float glass used for windows and glazing.",
+    "usage_guide": "Handle with suction cups. Tempered glass should be used for safety doors.",
+    "faqs": [
+      {
+        "q": "How heavy is Glass compared to other materials?",
+        "a": "Glass is surprisingly heavy, with a density of 2500 kg/m³, which is actually denser than standard concrete."
+      },
+      {
+        "q": "Can I cut Toughened / Tempered Glass?",
+        "a": "No. Tempered glass is under tension and will shatter into thousands of pieces if you try to cut it. It must be cut to size before tempering."
+      },
+      {
+        "q": "How do I calculate the weight of a glass pane?",
+        "a": "Multiply Length (m) x Width (m) x Thickness (mm) x 2.5. This gives the weight in kg."
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "name": "Asphalt / Bitumen",
+    "slug": "asphalt",
+    "density_kg_m3": 2240,
+    "description": "Used for road surfacing and driveways. A mixture of aggregate and bitumen binder.",
+    "usage_guide": "Laid hot and compacted. Provides a flexible, waterproof surface.",
+    "faqs": [
+      {
+        "q": "What is the recommended thickness for an Asphalt driveway?",
+        "a": "A typical residential driveway should have at least 50-75mm (2-3 inches) of compacted asphalt over a solid sub-base."
+      },
+      {
+        "q": "Can I install Asphalt by myself?",
+        "a": "Hot-mix asphalt requires special machinery to keep hot and roll flat. Cold-patch asphalt is available for small DIY repairs."
+      },
+      {
+        "q": "What is the density of Asphalt?",
+        "a": "Compacted asphalt weighs approximately 2240 kg/m³. It is crucial to account for compaction when ordering material."
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "name": "Clay Soil (Wet)",
+    "slug": "clay-soil-wet",
+    "density_kg_m3": 1760,
+    "description": "Heavy soil with high clay content, retained moisture.",
+    "usage_guide": "Difficult to dig. Can expand and shrink, affecting foundations.",
+    "faqs": [
+      {
+        "q": "Is Clay Soil good for building foundations?",
+        "a": "Clay expands when wet and shrinks when dry ('heave' and 'subsidence'). Foundations typically need to be deeper to reach stable ground."
+      },
+      {
+        "q": "Does Clay Soil drain well?",
+        "a": "No, clay particles are very fine and pack together, holding water. This often leads to waterlogging in gardens."
+      },
+      {
+        "q": "How heavy is wet Clay Soil?",
+        "a": "Wet clay is dense and sticky, weighing around 1760 kg/m³. It is very physically demanding to move by hand."
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "name": "Topsoil",
+    "slug": "topsoil",
+    "density_kg_m3": 1250,
+    "description": "The upper layer of soil, rich in organic matter. Used for gardening and landscaping.",
+    "usage_guide": "Spread for lawns and planting beds. Loose and easy to work.",
+    "faqs": [
+      {
+        "q": "How deep should Topsoil be for a new lawn?",
+        "a": "For a healthy lawn, a Topsoil depth of at least 100mm to 150mm (4-6 inches) is recommended to promote root growth."
+      },
+      {
+        "q": "How much does Topsoil weigh?",
+        "a": "Loose Topsoil weighs about 1250 kg/m³. A 'bulk bag' typically contains about 0.6 m³ or 750-850kg."
+      },
+      {
+        "q": "Does Topsoil settle over time?",
+        "a": "Yes, fluffy fresh topsoil will settle and compress over time, so you should overfill slightly to account for this."
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "name": "Water (Fresh)",
+    "slug": "water",
+    "density_kg_m3": 1000,
+    "description": "Pure fresh water.",
+    "usage_guide": "Used for mixing concrete, cleaning, and testing tanks.",
+    "faqs": [
+      {
+        "q": "What is the exact weight of 1 liter of Water?",
+        "a": "One liter of pure water weighs exactly 1 kilogram (at 4°C). This is the basis of the metric system's mass definition."
+      },
+      {
+        "q": "Does water temperature affect its density?",
+        "a": "Yes, but slightly. Heated water expands and is lighter, while water at 4°C is densest. For construction, 1000 kg/m³ is the standard."
+      },
+      {
+        "q": "Is Seawater heavier than Fresh Water?",
+        "a": "Yes, due to dissolved salts, seawater is denser, typically weighing around 1025 kg/m³."
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "name": "Limestone (Solid)",
+    "slug": "limestone",
+    "density_kg_m3": 2600,
+    "description": "Sedimentary rock primarily composed of calcium carbonate. Used in construction and cement.",
+    "usage_guide": "Used as building stone or crushed for aggregate.",
+    "faqs": [
+      {
+        "q": "Is Limestone a durable building material?",
+        "a": "Limestone is durable but can be susceptible to erosion from acid rain over long periods due to its calcium carbonate content."
+      },
+      {
+        "q": "What are the common uses for Limestone?",
+        "a": "It is widely used for architectural cladding, flooring tiles, and as the primary raw ingredient for manufacturing Portland cement."
+      },
+      {
+        "q": "How dense is solid Limestone?",
+        "a": "Solid Limestone is quite dense, typically around 2600 kg/m³, making it substantial and long-lasting."
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "name": "Sandstone",
+    "slug": "sandstone",
+    "density_kg_m3": 2300,
+    "description": "Sedimentary rock composed of sand-size mineral particles. Popular for paving.",
+    "usage_guide": "Excellent for patio slabs and walling.",
+    "faqs": [
+      {
+        "q": "Does Sandstone weather well outdoors?",
+        "a": "Yes, Sandstone is a popular paving choice because it weathers naturally to a beautiful patina and is frost resistant."
+      },
+      {
+        "q": "Is Sandstone slippery when wet?",
+        "a": "Natural 'riven' (split) sandstone provides good grip. However, smooth 'honed' sandstone can be slippery when wet."
+      },
+      {
+        "q": "How heavy is a typical Sandstone patio slab?",
+        "a": "Weight depends on thickness, but with a density of 2300 kg/m³, a standard 600x600x22mm slab weighs about 20kg."
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "name": "Basalt",
+    "slug": "basalt",
+    "density_kg_m3": 2900,
+    "description": "Dark, dense igneous rock. Very hard and durable.",
+    "usage_guide": "Used for cobblestones and high-strength crushed aggregate.",
+    "faqs": [
+      {
+        "q": "Is Basalt harder than Granite?",
+        "a": "Yes, Basalt is generally finer-grained, tougher, and denser than Granite, making it exceptionally durable."
+      },
+      {
+        "q": "What color is Basalt stone?",
+        "a": "Basalt is typically dark grey to black, giving it a modern, premium look for paving and cladding."
+      },
+      {
+        "q": "How heavy is Basalt?",
+        "a": "It is one of the heaviest common building stones, with a high density of approx 2900 kg/m³."
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "name": "Copper",
+    "slug": "copper",
+    "density_kg_m3": 8940,
+    "description": "Reddish-brown metal, highly conductive and malleable.",
+    "usage_guide": "Used for plumbing pipes and electrical wiring.",
+    "faqs": [
+      {
+        "q": "How heavy is Copper compared to Steel?",
+        "a": "Copper is denser than steel (8940 kg/m³ vs 7850 kg/m³), which adds to the cost of large copper components."
+      },
+      {
+        "q": "Does Copper corrode or rust?",
+        "a": "Copper does not rust like iron. Instead, it forms a green protective layer called 'patina' or 'verdigris' over time."
+      },
+      {
+        "q": "Why is Copper used for water pipes?",
+        "a": "Copper is biostatic (stops bacteria growth), non-toxic, resists corrosion, and is easy to join with solder."
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "name": "Lead",
+    "slug": "lead",
+    "density_kg_m3": 11340,
+    "description": "Very heavy, soft metal. Used for roofing flashings.",
+    "usage_guide": "Malleable sheet used to waterproof roof joints. Toxic, handle with care.",
+    "faqs": [
+      {
+        "q": "Why is Lead used on roofs?",
+        "a": "Lead is extremely malleable, allowing roofers to shape it around complex joints and chimneys to create a perfect waterproof seal."
+      },
+      {
+        "q": "Is Lead dangerous to handle?",
+        "a": "Yes, lead is toxic. You should wash your hands thoroughly after handling lead flashing and avoid inhaling any dust."
+      },
+      {
+        "q": "How heavy is Lead?",
+        "a": "Lead is incredibly dense at 11340 kg/m³. A small roll of lead flashing is surprisingly difficult to lift."
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "name": "Zinc",
+    "slug": "zinc",
+    "density_kg_m3": 7135,
+    "description": "Bluish-white metal. Used for galvanizing steel and roofing sheets.",
+    "usage_guide": "Often used as a coating or for modern roofing cladding.",
+    "faqs": [
+      {
+        "q": "What is the process of Galvanizing?",
+        "a": "Galvanizing is the process of applying a protective zinc coating to steel to prevent rusting."
+      },
+      {
+        "q": "Does Zinc roofing rust?",
+        "a": "Zinc is non-ferrous and does not rust. It forms a self-healing patina that gives it an incredibly long lifespan (often 60-100 years)."
+      },
+      {
+        "q": "How heavy is Zinc?",
+        "a": "Zinc has a density of 7135 kg/m³, which is slightly lighter than steel."
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "name": "Brass",
+    "slug": "brass",
+    "density_kg_m3": 8500,
+    "description": "Alloy of copper and zinc. Used for fittings and decoration.",
+    "usage_guide": "Common in door handles, screws, and plumbing fittings.",
+    "faqs": [
+      {
+        "q": "Does Brass rust outdoors?",
+        "a": "Brass does not rust (oxidize iron), but it will tarnish and turn brown/greenish if exposed to the elements without a lacquer coating."
+      },
+      {
+        "q": "Is Brass a strong metal?",
+        "a": "Brass is durable and low-friction, making it ideal for moving parts like door locks, gears, and valves."
+      },
+      {
+        "q": "Why is Brass used for door handles?",
+        "a": "Beyond its gold-like appearance, brass has natural antimicrobial properties that help kill germs on high-touch surfaces."
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "name": "Plywood",
+    "slug": "plywood",
+    "density_kg_m3": 600,
+    "description": "Engineered wood made from thin sheets of veneer glued together.",
+    "usage_guide": "Used for sheathing, flooring, and concrete forms.",
+    "faqs": [
+      {
+        "q": "Is Plywood strong?",
+        "a": "Yes, Plywood has grains running in alternating directions (cross-graining), which reduces warping and increases strength."
+      },
+      {
+        "q": "Can Plywood get wet?",
+        "a": "Standard plywood will delaminate if wet. You must use 'Marine Plywood' or 'WBP' (Weather & Boil Proof) plywood for wet areas."
+      },
+      {
+        "q": "What is the density of Plywood?",
+        "a": "Plywood density varies by wood type but averages 600 kg/m³. It is generally consistent and easy to calculate loads for."
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "name": "MDF (Medium Density Fiberboard)",
+    "slug": "mdf",
+    "density_kg_m3": 750,
+    "description": "Engineered wood product made from wood fibers. Smooth surface.",
+    "usage_guide": "Used for cabinetry and trim. Do not use outdoors or in wet areas.",
+    "faqs": [
+      {
+        "q": "Is MDF waterproof?",
+        "a": "No. MDF acts like a sponge and will swell irreversibly if it gets wet. It should only be used in dry internal areas."
+      },
+      {
+        "q": "Why is MDF heavier than Plywood?",
+        "a": "MDF is made of highly compressed wood fibers and resin, giving it a higher density (750 kg/m³) than standard plywood."
+      },
+      {
+        "q": "Does MDF hold screws well?",
+        "a": "MDF splits easily. You must always drill pilot holes before inserting screws, especially near the edges."
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "name": "Plasterboard / Drywall",
+    "slug": "plasterboard",
+    "density_kg_m3": 800,
+    "description": "Gypsum plaster pressed between paper sheets. Used for internal walls.",
+    "usage_guide": "Screw to studs. Tape and joint for a smooth finish.",
+    "faqs": [
+      {
+        "q": "Is Plasterboard fire resistant?",
+        "a": "Yes, the gypsum core contains chemically combined water, which is released as steam when heated, slowing fire spread."
+      },
+      {
+        "q": "Can Plasterboard support heavy weights?",
+        "a": "Not directly. You should screw heavy items (like TV brackets) into the timber studs behind the board or use specialist hollow-wall anchors."
+      },
+      {
+        "q": "What is the density of Plasterboard?",
+        "a": "Plasterboard has a density of approximately 800 kg/m³. A standard 2.4m x 1.2m sheet weighs about 25-30kg."
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "name": "Cement Mortar",
+    "slug": "cement-mortar",
+    "density_kg_m3": 2160,
+    "description": "Mixture of cement, sand, and water. Used to bond bricks and blocks.",
+    "usage_guide": "Apply between masonry units. Sets hard.",
+    "faqs": [
+      {
+        "q": "What is the standard mix ratio for Mortar?",
+        "a": "A common mix is 1 part cement to 4 or 5 parts soft sand (or builder's sand), sometimes with a plasticizer added for workability."
+      },
+      {
+        "q": "How long does Mortar take to set?",
+        "a": "Mortar begins to stiffen in 1-2 hours but takes days to cure fully. Protect it from frost or drying out too quickly during this time."
+      },
+      {
+        "q": "Is Mortar waterproof?",
+        "a": "Standard mortar is water-resistant but not waterproof. For damp areas, integral waterproofer additives are often included in the mix."
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "name": "Crushed Stone",
+    "slug": "crushed-stone",
+    "density_kg_m3": 1600,
+    "description": "Angular rock fragments. Used for road base and concrete.",
+    "usage_guide": "Compacts well due to angular shape. Good for sub-bases.",
+    "faqs": [
+      {
+        "q": "How is Crushed Stone different from Gravel?",
+        "a": "Gravel is naturally weathered and round; Crushed Stone is mechanically broken rock with sharp, angular edges that lock together better."
+      },
+      {
+        "q": "Is Crushed Stone good for drainage?",
+        "a": "Yes, 'Clean' crushed stone (without dust) drains very well. Stone with dust ('MOT Type 1') compacts to form a solid, non-draining base."
+      },
+      {
+        "q": "What is the density of Crushed Stone?",
+        "a": "Loose crushed stone weighs approx 1600 kg/m³. When compacted for a driveway base, the density increases significantly."
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "name": "Snow (Freshly Fallen)",
+    "slug": "snow-fresh",
+    "density_kg_m3": 100,
+    "description": "Light, fluffy snow. Consideration for roof loads.",
+    "usage_guide": "Accumulates on roofs. Monitor weight on flat roofs.",
+    "faqs": [
+      {
+        "q": "Is regular fresh snow heavy?",
+        "a": "Fresh powdery snow is relatively light (approx 100 kg/m³), but it can accumulate rapidly. 1 meter of snow weighs as much as 10cm of water."
+      },
+      {
+        "q": "Why do I need to worry about snow load on roofs?",
+        "a": "While individual flakes are light, tons of accumulated snow can exceed the design load of a flat roof, causing collapse."
+      },
+      {
+        "q": "Does rain make snow heavier?",
+        "a": "Yes, rain falling on snow acts like a sponge. The snow absorbs the water, potentially increasing its weight by 4-5 times immediately."
+      }
+    ]
+  },
+  {
+    "id": 34,
+    "name": "Snow (Compacted)",
+    "slug": "snow-compacted",
+    "density_kg_m3": 500,
+    "description": "Old snow that has settled and compressed.",
+    "usage_guide": "Much denser than fresh snow. significant load.",
+    "faqs": [
+      {
+        "q": "How much does Compacted Snow weigh?",
+        "a": "Old, settled snow can weigh 500 kg/m³ or more—half the weight of water. This creates immense structural stress."
+      },
+      {
+        "q": "Is compacted snow the same as ice?",
+        "a": "Not quite, but it is in transition. As it compresses further and refreezes, it turns into solid ice."
+      },
+      {
+        "q": "Should I remove compacted snow from my roof?",
+        "a": "If signs of structural stress (creaking, bowing) appear, professional removal is recommended. It is much heavier than it looks."
+      }
+    ]
+  },
+  {
+    "id": 35,
+    "name": "Ice",
+    "slug": "ice",
+    "density_kg_m3": 917,
+    "description": "Frozen water.",
+    "usage_guide": "Occurs in gutters and on roofs. Expands when freezing.",
+    "faqs": [
+      {
+        "q": "Does Ice weigh the same as water?",
+        "a": "No, Ice expands as it freezes, making it less dense (917 kg/m³) than liquid water (1000 kg/m³), which is why ice floats."
+      },
+      {
+        "q": "Can Ice damage concrete driveways?",
+        "a": "Yes, water entering cracks and freezing expands (Freeze-Thaw action), which can spall or crack concrete surfaces."
+      },
+      {
+        "q": "Is Ice heavier than Snow?",
+        "a": "Yes, solid ice is nearly 10 times heavier than fresh snow by volume, posing a major risk to gutters and eaves."
+      }
+    ]
+  },
+  {
+    "id": 36,
+    "name": "Chalk",
+    "slug": "chalk",
+    "density_kg_m3": 2100,
+    "description": "Soft white limestone.",
+    "usage_guide": "Used in lime production and as a filler.",
+    "faqs": [
+      {
+        "q": "Is Chalk a soft rock?",
+        "a": "Yes, Chalk is a porous, soft form of limestone that can often be scratched with a fingernail."
+      },
+      {
+        "q": "Does Chalk absorb water?",
+        "a": "Yes, chalk is highly porous and can hold a significant amount of water, which makes it susceptible to frost damage."
+      },
+      {
+        "q": "What is the density of Chalk?",
+        "a": "Solid chalk has a density of around 2100 kg/m³, making it lighter than granite or marble."
+      }
+    ]
+  },
+  {
+    "id": 37,
+    "name": "Coal (Anthracite)",
+    "slug": "coal",
+    "density_kg_m3": 1550,
+    "description": "Solid fossil fuel. Hard black rock.",
+    "usage_guide": "Used for heating. Stored in bunkers.",
+    "faqs": [
+      {
+        "q": "How heavy is Coal for storage?",
+        "a": "Anthracite coal is moderately dense (1550 kg/m³). You need to ensure your coal bunker is strong enough to hold the bulk weight."
+      },
+      {
+        "q": "Does Coal degrade in storage?",
+        "a": "Coal is generally stable, but it can create dust. It should be kept dry to maximize burning efficiency."
+      },
+      {
+        "q": "Does Coal take up a lot of space?",
+        "a": "Yes, because of irregular shapes, loose coal has a lot of air gaps, taking up more volume than its solid density suggests."
+      }
+    ]
+  },
+  {
+    "id": 38,
+    "name": "Cork",
+    "slug": "cork",
+    "density_kg_m3": 240,
+    "description": "Bark of the cork oak. Very lightweight.",
+    "usage_guide": "Used for insulation and flooring.",
+    "faqs": [
+      {
+        "q": "Is Cork a lightweight material?",
+        "a": "Yes, Cork is one of the lightest building materials (240 kg/m³), making it excellent for thermal and acoustic insulation."
+      },
+      {
+        "q": "Is Cork waterproof?",
+        "a": "Cork contains Suberin, a waxy substance that makes it naturally resistant to liquids and rot."
+      },
+      {
+        "q": "Is Cork flooring durable?",
+        "a": "It is resilient and 'bounces back' from impacts, but it can be scratched by heavy furniture or pet claws."
+      }
+    ]
+  },
+  {
+    "id": 39,
+    "name": "Rubber",
+    "slug": "rubber",
+    "density_kg_m3": 1100,
+    "description": "Elastic polymer. Used for seals and flooring.",
+    "usage_guide": "Used for dampening vibration and waterproofing.",
+    "faqs": [
+      {
+        "q": "Does Natural Rubber degrade in sunlight?",
+        "a": "Yes, UV light attacking the polymer chains causes rubber to crack and perish over time unless UV stabilizers are added."
+      },
+      {
+        "q": "Is Rubber heavier than water?",
+        "a": "Yes, most rubber compounds (approx 1100 kg/m³) are slightly denser than water and will sink."
+      },
+      {
+        "q": "Can rubber flooring be recycled?",
+        "a": "Yes, rubber mats and tires are often recycled into 'crumb rubber' for playgrounds or new flooring products."
+      }
+    ]
+  },
+  {
+    "id": 40,
+    "name": "Porcelain",
+    "slug": "porcelain",
+    "density_kg_m3": 2400,
+    "description": "Ceramic material. Used for tiles and sanitary ware.",
+    "usage_guide": "Very hard and non-porous. Ideal for bathrooms.",
+    "faqs": [
+      {
+        "q": "Is Porcelain harder than standard Ceramic?",
+        "a": "Yes, Porcelain is fired at higher temperatures, making it harder, denser, and less porous than standard ceramic tile."
+      },
+      {
+        "q": "Can I use Porcelain tiles outdoors?",
+        "a": "Yes, because it absorbs very little water, porcelain is frost-resistant and ideal for outdoor patios."
+      },
+      {
+        "q": "What is the density of Porcelain?",
+        "a": "Porcelain has a density similar to concrete, around 2400 kg/m³."
+      }
+    ]
+  },
+  {
+    "id": 41,
+    "name": "Gold",
+    "slug": "gold",
+    "density_kg_m3": 19300,
+    "description": "Precious metal. Soft and conductive.",
+    "usage_guide": "Not for structural use! Electronics and plating.",
+    "faqs": [
+      {
+        "q": "Is Gold heavily used in construction?",
+        "a": "No, due to cost! It is only used in trace amounts for high-end electronics or gold-leaf architectural details."
+      },
+      {
+        "q": "Why is Gold so heavy?",
+        "a": "Gold is one of the densest metals on earth (19300 kg/m³). A small cube of gold weighs nearly 20 times more than water."
+      },
+      {
+        "q": "Does Gold tarnish or rust?",
+        "a": "No, Gold is chemically inert and will strictly never rust or tarnish, maintaining its shine forever."
+      }
+    ]
+  },
+  {
+    "id": 42,
+    "name": "Silver",
+    "slug": "silver",
+    "density_kg_m3": 10490,
+    "description": "Precious metal. Highest conductivity.",
+    "usage_guide": "Electrical contacts and decoration.",
+    "faqs": [
+      {
+        "q": "Is Silver heavier than Steel?",
+        "a": "Yes, Silver (10490 kg/m³) is significantly denser and heavier than steel."
+      },
+      {
+        "q": "Does Silver tarnish?",
+        "a": "Yes, Silver reacts with sulfur in the air to form black silver sulfide (tarnish), unlike gold."
+      },
+      {
+        "q": "Why is Silver used in electronics?",
+        "a": "Silver has the highest electrical conductivity of any metal, even better than copper or gold."
+      }
+    ]
+  },
+  {
+    "id": 43,
+    "name": "Platinum",
+    "slug": "platinum",
+    "density_kg_m3": 21450,
+    "description": "Dense, malleable, ductile precious metal.",
+    "usage_guide": "Catalytic converters and jewelry.",
+    "faqs": [
+      {
+        "q": "Is Platinum heavier than Gold?",
+        "a": "Yes, Platinum (21450 kg/m³) is slightly denser than gold (19300 kg/m³)."
+      },
+      {
+        "q": "Is Platinum durable?",
+        "a": "Yes, it is extremely chemically stable and resistant to wear and corrosion, hence its use in catalytic converters."
+      },
+      {
+        "q": "What are the industrial uses of Platinum?",
+        "a": "Beyond jewelry, it is critical for vehicle emissions control and high-temperature industrial crucibles."
+      }
+    ]
+  },
+  {
+    "id": 44,
+    "name": "Titanium",
+    "slug": "titanium",
+    "density_kg_m3": 4500,
+    "description": "Strong, lustrous, corrosion-resistant transition metal.",
+    "usage_guide": "Aerospace and high-performance engineering.",
+    "faqs": [
+      {
+        "q": "Is Titanium stronger than Steel?",
+        "a": "Titanium has a strength comparable to steel but is 45% lighter, giving it a superior strength-to-weight ratio."
+      },
+      {
+        "q": "What is the density of Titanium?",
+        "a": "At 4500 kg/m³, Titanium is much lighter than steel (7850 kg/m³) but heavier than aluminum (2700 kg/m³)."
+      },
+      {
+        "q": "Does Titanium rust?",
+        "a": "No, Titanium is virtually immune to corrosion in natural environments, including seawater."
+      }
+    ]
+  },
+  {
+    "id": 45,
+    "name": "Bamboo",
+    "slug": "bamboo",
+    "density_kg_m3": 350,
+    "description": "Fast-growing grass used as a building material.",
+    "usage_guide": "Scaffolding, flooring, and furniture.",
+    "faqs": [
+      {
+        "q": "Is Bamboo technically a wood?",
+        "a": "No, Bamboo is technically a giant grass, but it is harvested and treated similarly to timber for construction."
+      },
+      {
+        "q": "Is Bamboo a sustainable material?",
+        "a": "Yes, extremely. Bamboo grows rapidly and can be harvested in 3-5 years compared to 20+ years for trees."
+      },
+      {
+        "q": "How light is Bamboo?",
+        "a": "It is light (approx 350-500 kg/m³) but has surprising tensile strength, which is why it is used for scaffolding in Asia."
+      }
+    ]
+  },
+  {
+    "id": 46,
+    "name": "Straw (Baled)",
+    "slug": "straw",
+    "density_kg_m3": 100,
+    "description": "Agricultural byproduct. Used for insulation/bale houses.",
+    "usage_guide": "Superb insulation. Must be kept dry.",
+    "faqs": [
+      {
+        "q": "Is a Straw Bale house flammable?",
+        "a": "Loose straw is flammable, but tightlybaled straw restricts oxygen, making it surprisingly fire-resistant when plastered."
+      },
+      {
+        "q": "Is Straw a cheap building material?",
+        "a": "Yes, straw is an agricultural byproduct and is very cost-effective for walls and insulation."
+      },
+      {
+        "q": "How good is Straw insulation?",
+        "a": "Excellent. Thick straw bale walls provide very high R-values (thermal resistance), keeping homes warm in winter."
+      }
+    ]
+  },
+  {
+    "id": 47,
+    "name": "Epoxy Resin",
+    "slug": "epoxy",
+    "density_kg_m3": 1150,
+    "description": "Thermosetting polymer. Adhesive and coating.",
+    "usage_guide": "Flooring, countertops, and strong bonding.",
+    "faqs": [
+      {
+        "q": "How strong is Epoxy Resin adhesive?",
+        "a": "Structural epoxy is incredibly strong often stronger than the materials it is bonding together (concrete or wood)."
+      },
+      {
+        "q": "Is cured Epoxy waterproof?",
+        "a": "Yes, epoxy creates a seamless, non-porous surface that is completely waterproof and resistant to chemicals."
+      },
+      {
+        "q": "What is the density of Epoxy?",
+        "a": "Epoxy has a density of around 1150 kg/m³, similar to other hard plastics and rubbers."
+      }
+    ]
+  },
+  {
+    "id": 48,
+    "name": "Polyurethane Foam",
+    "slug": "polyurethane-foam",
+    "density_kg_m3": 30,
+    "description": "Lightweight foam used for insulation.",
+    "usage_guide": "Cavity wall and roof insulation.",
+    "faqs": [
+      {
+        "q": "Is Polyurethane Foam heavy?",
+        "a": "No, it is extremely light (30 kg/m³) as it is mostly composed of trapped air bubbles."
+      },
+      {
+        "q": "How effective is Foam insulation?",
+        "a": "It is one of the most efficient insulators available, offering high thermal resistance for a relatively thin layer."
+      },
+      {
+        "q": "Is foam insulation flammable?",
+        "a": "It can be. Modern construction foams are treated with fire retardants, but they should still be covered with fire-resistant plasterboard."
+      }
+    ]
+  },
+  {
+    "id": 49,
+    "name": "Cardboard",
+    "slug": "cardboard",
+    "density_kg_m3": 680,
+    "description": "Paper-based material. Packaging/prototyping.",
+    "usage_guide": "Temporary protection for floors.",
+    "faqs": [
+      {
+        "q": "Is Cardboard strong enough for construction protection?",
+        "a": "Corrugated cardboard is excellent for temporary floor protection during renovation, preventing paint spills and scratches."
+      },
+      {
+        "q": "What happens if Cardboard gets wet?",
+        "a": "Cardboard loses all structural integrity immediately when wet. It turns to mush and must be replaced."
+      },
+      {
+        "q": "Is Cardboard recyclable?",
+        "a": "Yes, dry cardboard is one of the easiest and most widely recycled materials in the world."
+      }
+    ]
+  },
+  {
+    "id": 50,
+    "name": "Mercury",
+    "slug": "mercury",
+    "density_kg_m3": 13534,
+    "description": "Liquid metal. Used in thermometers/switches.",
+    "usage_guide": "Hazardous material. Do not handle.",
+    "faqs": [
+      {
+        "q": "Is Mercury liquid at room temperature?",
+        "a": "Yes, Mercury is the only metal that is liquid at standard room temperature and pressure."
+      },
+      {
+        "q": "How heavy is liquid Mercury?",
+        "a": "It is incredibly dense (13534 kg/m³)—more denser than lead. A liter bottle of mercury would weigh over 13.5 kg."
+      },
+      {
+        "q": "Is Mercury toxic?",
+        "a": "Yes, highly toxic. Mercury vapors and skin contact can cause severe neurological damage. It is rarely used in modern construction."
+      }
+    ]
+  }
+]

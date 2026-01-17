@@ -1,0 +1,29 @@
+# Enable Rewrite Engine
+Options +FollowSymLinks -MultiViews
+RewriteEngine On
+# RewriteBase /
+
+# Prevent directory listing
+Options -Indexes
+DirectoryIndex index.php
+
+# 1. Sitemap (Static File)
+RewriteRule ^sitemap.xml$ sitemap.php [L]
+
+# Routing Rules
+RewriteRule ^calculator/([a-zA-Z0-9-]+)$ index.php?page=calculator&material=$1 [L,QSA]
+RewriteRule ^blog/([a-zA-Z0-9-]+)$ index.php?page=blog_post&slug=$1 [L,QSA]
+RewriteRule ^blog/?$ index.php?page=blog [L,QSA]
+
+# Static Pages
+RewriteRule ^about/?$ index.php?page=about [L,QSA]
+RewriteRule ^contact/?$ index.php?page=contact [L,QSA]
+RewriteRule ^privacy/?$ index.php?page=privacy [L,QSA]
+RewriteRule ^terms/?$ index.php?page=terms [L,QSA]
+RewriteRule ^sitemap/?$ index.php?page=sitemap [L,QSA]
+
+# Main Entry Point
+RewriteRule ^index\.php$ - [L]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule . index.php [L]

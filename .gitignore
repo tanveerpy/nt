@@ -1,0 +1,14 @@
+# System Files
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+
+# Dependencies
+vendor/
+node_modules/
+
+# Local Config (Optional, but we are committing config.php for now)
+# config.local.php
